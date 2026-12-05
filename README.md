@@ -42,12 +42,15 @@ Sitio web personal tipo hoja de vida / portafolio, hecho con HTML, CSS y Bootstr
 
 Como Bootstrap y los iconos se cargan por CDN, se necesita conexión a internet para verlos correctamente.
 
-## Formulario de contacto
+Página de proyectos (proyectos.html)
+Es una galería con los seis trabajos que ha realizado. Cada uno aparece en una tarjeta con su captura, nombre, descripción corta, etiquetas de las tecnologías usadas y un enlace para abrirlo. Los proyectos son:
 
-El formulario de `contacto.html` tiene `action="#"`, por lo que todavía no envía mensajes. Para que funcione puedes usar un servicio como:
-
-- [Formspree](https://formspree.io): cambia el `action` por `https://formspree.io/f/TU_ID`.
-- [EmailJS](https://www.emailjs.com).
+Portafolio
+Clothes bazar (tienda de ropa)
+Blog de Isabel Allende
+Viajeros (blog de viajeros de Royal Enfield)
+Página sostenible (tiendas y hábitos sostenibles)
+Blog sostenible (información ambiental)
 
 ## Autora
 
