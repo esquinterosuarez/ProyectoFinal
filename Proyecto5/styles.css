@@ -1,0 +1,243 @@
+header { 
+    display: inline-flex; 
+    justify-content: space-between;  
+    align-items: center;      
+    width: 100%;
+    height: 60px;        
+    background-color: #263238; 
+} 
+
+.logo { 
+    color: #FFFFFF; 
+    font-weight: bold; 
+    font-size: 30px; 
+} 
+
+
+ul { 
+    display: flex;       
+    gap: 20px; 
+    justify-content: center;
+    align-items: center;
+    
+} 
+
+a { 
+    color: #ECEFF1;
+    justify-content: center;
+    text-decoration: none;
+    font-size: 18px;
+    
+}
+
+.suscribete {
+    border: 3px solid green;
+    border-radius: 10px;
+    color: white;
+    background-color: green;
+    margin-right: 10px;
+    
+}
+
+.hover {
+    display: flex;
+    background-color: #cbd9e0;
+    gap: 16px;
+    width: 100%;
+}
+
+.tarjeta {
+    flex: 1;
+    width: 100%;
+    padding: 45px;
+    
+}
+
+.tarjeta h8 {
+    color: rgb(9, 143, 9);
+    width: 100%;
+    border: 2px rgb(119, 187, 119);
+    border-radius: 8px;
+    background-color: rgb(168, 211, 168);
+    padding: 5px;
+    margin-left: 45px;
+    
+}
+
+.tarjeta h1 {
+    padding: 5px;
+    width: 100%;
+    margin-left: 45px;
+    font-size: 2.5rem;
+}
+
+.tarjeta p{
+    padding: 5px;
+    width: 100%;
+    margin-left: 45px;
+    font-size: 1.5rem;
+}
+
+.tarjeta button {
+    margin-left: 55px;
+    border: 2px solid green;
+    border-radius: 30px;
+    background-color: green;
+    color: white;
+    padding: 10px;
+
+}
+
+.tarjeta img {
+    margin-left: 250px;
+    margin-right: 60px ;
+    border-radius: 10px;
+    width: 500px;
+}
+
+.main {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.boton {
+    border: 2px solid rgb(158, 158, 137);
+    border-radius: 20px;
+    padding: 10px ;
+}
+
+.productos {
+    display: grid;
+    gap: 50px;
+    padding: 10px;
+}
+
+.productos h1 {
+    padding: 10px;
+    width: 100%;
+}
+
+.fondo {
+    grid-template-columns: repeat(3, 2fr);
+    display: grid;
+    gap: 50px;
+    padding: 10px;
+}
+
+.parte1 {
+    border: 2px solid rgb(119, 117, 117);
+    border-radius: 20px;
+    gap: 20px;
+}
+
+.parte1 img {
+    width: 100px;
+    padding:5px;            
+    border-radius: 8px; 
+    display: block;
+    height: auto;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+.banner {
+    background-color: rgb(146, 204, 146);
+    padding: 8px;
+    border-radius: 13px;
+}
+.banner2 {
+    background-color: rgb(122, 201, 177);
+    padding: 8px;
+    border-radius: 13px;
+}
+.banner3 {
+    background-color: rgb(218, 216, 105);
+    padding: 8px;
+    border-radius: 13px;
+}
+.banner4 {
+    background-color: rgb(107, 114, 175);
+    padding: 8px;
+    border-radius: 13px;
+}
+.banner5 {
+    background-color: rgb(192, 122, 199);
+    padding: 8px;
+    border-radius: 13px;
+}
+.banner6 {
+    background-color: rgb(107, 110, 112);
+    padding: 8px;
+    border-radius: 13px;
+}
+.parte1 h8 {
+    color: rgb(9, 143, 9);
+    width: 100%;
+    border: 2px rgb(119, 187, 119);
+    border-radius: 8px;
+    background-color: rgb(168, 211, 168);
+    padding: 0 10px 5px;
+    margin-left: 45px;
+    line-height: 2rem;
+}
+
+.parte1 h3 {
+    margin-left: 35px;
+}
+
+.parte1 p {
+    margin-left: 35px;
+}
+
+footer { 
+    padding: 24px 40px;
+    background-color: #263238;
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start; 
+}
+
+.lateral {
+    justify-content: space-between;  
+    line-height: 2rem;
+    padding: 5px;
+}
+
+.lateral h3 {
+    color: #ece4e4;  
+    font-size: 30px;
+    margin:  0;
+}
+
+.lateral p {
+    font-size: 15px;
+    color: #ece4e4;
+    margin-bottom: 6px;
+    margin-top: 4px;
+}
+
+.columnas {
+    display: flex;
+    gap: 60px;                      
+    }
+
+.secciones h4,
+    .siguenos h4 {
+    margin: 0 0 10px;
+    color: #cbd9e0;
+    }
+
+.footer a {
+    color: #ece4e4;
+    text-decoration: none;
+    }
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+
+
