@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyectos - Mi Portafolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0a0e1a;
+            color: #c8d6e5;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        .navbar {
+            background-color: #0d1220 !important;
+            border-bottom: 1px solid #1a2340;
+        }
+        .navbar-brand {
+            font-weight: 800;
+            font-size: 1.5rem;
+            color: #fff !important;
+        }
+        .navbar-brand span { color: #5c6bc0; }
+        .nav-link { color: #8892b0 !important; font-size: 0.95rem; transition: color 0.3s; }
+        .nav-link:hover { color: #fff !important; }
+        .btn-cv-nav {
+            background-color: #5c6bc0; color: #fff; border: none;
+            border-radius: 8px; padding: 8px 20px; font-weight: 600; font-size: 0.9rem;
+        }
+        .btn-cv-nav:hover { background-color: #3f51b5; color: #fff; }
+
+        .page-header {
+            padding: 120px 0 40px;
+            text-align: center;
+        }
+        .page-header h1 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #fff;
+        }
+        .page-header h1 i { color: #5c6bc0; margin-right: 10px; }
+        .page-header p { color: #8892b0; font-size: 1.1rem; margin-top: 10px; }
+
+        .project-card {
+            background-color: #111827;
+            border: 1px solid #1e2a45;
+            border-radius: 16px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+            height: 100%;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(92, 107, 192, 0.15);
+        }
+        .project-card-img {
+            width: 100%; height: 200px; object-fit: cover;
+            border-radius: 12px 12px 0 0;
+        }
+        .project-card-body { padding: 20px; }
+        .project-card-title {
+            font-size: 1.2rem; font-weight: 700; color: #fff; margin-bottom: 8px;
+        }
+        .project-card-text {
+            font-size: 0.9rem; color: #8892b0; line-height: 1.6; margin-bottom: 15px;
+        }
+        .tech-tag {
+            display: inline-block; padding: 4px 12px; border-radius: 6px;
+            font-size: 0.75rem; font-weight: 600; margin-right: 6px; margin-bottom: 5px;
+        }
+        .tag-html { background-color: #e44d26; color: #fff; }
+        .tag-css { background-color: #264de4; color: #fff; }
+        .tag-js { background-color: #f0db4f; color: #333; }
+        .tag-bootstrap { background-color: #7952b3; color: #fff; }
+        .tag-react { background-color: #61dafb; color: #333; }
+        .tag-node { background-color: #68a063; color: #fff; }
+        .tag-python { background-color: #3776ab; color: #fff; }
+        .tag-php { background-color: #777bb4; color: #fff; }
+
+        .btn-ver-proyecto {
+            display: inline-block; margin-top: 10px;
+            color: #5c6bc0; text-decoration: none; font-weight: 600; font-size: 0.9rem;
+        }
+        .btn-ver-proyecto:hover { color: #7986cb; }
+
+        footer {
+            background-color: #0d1220; border-top: 1px solid #1a2340;
+            padding: 30px 0; margin-top: 60px;
+        }
+        footer p { color: #8892b0; font-size: 0.9rem; }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR (igual que index.html) -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">M<span>R</span></a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html#sobre-mi">Sobre mí</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="proyectos.html">Proyectos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="index.html#habilidades">Habilidades</a></li>
+                    <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+                </ul>
+                <a href="images/Estefania_HV.pdf" download="Mi_CV.pdf" class="btn btn-cv-nav">
+                    <i class="bi bi-download me-1"></i> CV
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER DE LA PÁGINA -->
+    <div class="page-header">
+        <div class="container">
+            <h1><i class="bi bi-folder"></i> Mis Proyectos</h1>
+            <p>Aquí encontrarás todos mis trabajos y proyectos realizados</p>
+        </div>
+    </div>
+
+    <!-- ============================================================
+        TODOS LOS 6 PROYECTOS
+        
+        ============================================================ -->
+    <section class="pb-5">
+        <div class="container">
+            <div class="row g-4">
+
+                <!-- ==================== PROYECTO 1 (p1) ==================== -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <!-- IMAGEN-->
+                        <img src="images/Proyecto1.png" alt="Captura del proyecto Portafolio" class="project-card-img">
+                    <div class="project-card-body">
+                        <h5 class="project-card-title">Portafolio</h5>
+                        <p class="project-card-text">
+                            Portafolio sobre la información y habilidades sobre mí.
+                        </p>
+                            <!-- TAGS-->
+                            <div>
+                                <span class="tech-tag tag-html">HTML</span>
+                                <span class="tech-tag tag-css">CSS</span>
+                                <span class="tech-tag tag-js">JS</span>
+                            </div>
+                            <!-- ENLACE-->
+                            <br>
+                            <a href="Proyecto1/index.html" class="btn-ver-proyecto">
+                                Ver proyecto <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== PROYECTO 2 (p2) ==================== -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <!-- IMAGEN: Reemplaza con captura de tu proyecto p2 -->
+                        <img src="images/Proyecto2.png" alt="Captura del proyecto Clothes bazar" class="project-card-img">
+                    <div class="project-card-body">
+                        <h5 class="project-card-title">Clothes bazar</h5>
+                        <p class="project-card-text">
+                            Página web sobre una tienda de ropa.
+                        </p>
+                            <!-- TAGS: Cambia según las tecnologías que usaste en p2 -->
+                            <div>
+                                <span class="tech-tag tag-html">HTML</span>
+                                <span class="tech-tag tag-css">CSS</span>
+                                <span class="tech-tag tag-js">JS</span>
+                            </div>
+                            <br>
+                            <a href="Proyecto2/index.html" class="btn-ver-proyecto">
+                                Ver proyecto <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== PROYECTO 3 (p3) ==================== -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <!-- IMAGEN-->
+                        <img src="images/Proyecto3.png" alt="Captura del proyecto Blog Isabel Allende" class="project-card-img">
+                    <div class="project-card-body">
+                        <h5 class="project-card-title">Blog Isabel Allende</h5>
+                        <p class="project-card-text">
+                            Página web sobre información de Isabel Allende.
+                        </p>
+                            <!-- TAGS-->
+                            <div>
+                                <span class="tech-tag tag-html">HTML</span>
+                                <span class="tech-tag tag-css">CSS</span>
+                                <span class="tech-tag tag-js">JS</span>
+                            </div>
+                            <br>
+                            <a href="Proyecto3/index.html" class="btn-ver-proyecto">
+                                Ver proyecto <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== PROYECTO 4 (p4) ==================== -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <!-- IMAGEN-->
+                        <img src="images/Proyecto4.png"
+                            alt="Proyecto 4" class="project-card-img">
+                        <div class="project-card-body">
+                            <!-- TÍTULO-->
+                            <h5 class="project-card-title">Viajeros</h5>
+                            <!-- DESCRIPCIÓN: -->
+                            <p class="project-card-text">
+                                Blog de viajeros de royal enfield.
+                            </p>
+                            <!-- TAGS: -->
+                            <div>
+                                <span class="tech-tag tag-html">HTML</span>
+                                <span class="tech-tag tag-css">CSS</span>
+                                <span class="tech-tag tag-js">JS</span>
+                                <span class="tech-tag tag-bootstrap">Bootstrap</span>
+                            </div>
+                            <br>
+                            <a href="Proyecto4/index.html" class="btn-ver-proyecto">
+                                Ver proyecto <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== PROYECTO 5 (p5) ==================== -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <!-- IMAGEN-->
+                        <img src="images/Proyecto5.png"
+                            alt="Proyecto 5" class="project-card-img">
+                        <div class="project-card-body">
+                            <!-- TÍTULO: Cambia por el nombre de tu proyecto p5 -->
+                            <h5 class="project-card-title">Página sostenible</h5>
+                            <!-- DESCRIPCIÓN: Cambia por la descripción de tu proyecto p5 -->
+                            <p class="project-card-text">
+                                Información de tiendas sostenibles, hábitos y entre otros
+                            </p>
+                            <!-- TAGS -->
+                            <div>
+                                <span class="tech-tag tag-html">HTML</span>
+                                <span class="tech-tag tag-css">CSS</span>
+                                <span class="tech-tag tag-js">JS</span>
+                            </div>
+                            <br>
+                            <a href="Proyecto5/index.html" class="btn-ver-proyecto">
+                                Ver proyecto <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==================== PROYECTO 6 (p6) ==================== -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="project-card">
+                        <!-- IMAGEN-->
+                        <img src="images/Proyecto6.png"
+                            alt="Proyecto 6" class="project-card-img">
+                        <div class="project-card-body">
+                            <h5 class="project-card-title">Blog sostenible</h5>
+                            <p class="project-card-text">
+                                Blog sobre información de ambiental y sostenible.
+                            </p>
+                            <!-- TAGS -->
+                            <div>
+                                <span class="tech-tag tag-html">HTML</span>
+                                <span class="tech-tag tag-css">CSS</span>
+                                <span class="tech-tag tag-js">JS</span>
+                            </div>
+                            <br>
+                            <a href="Proyecto6/index.html" class="btn-ver-proyecto">
+                                Ver proyecto <i class="bi bi-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+<footer>
+        <div class="container text-center">
+            <p class="mb-2">
+                <!-- CAMBIA por tu nombre -->
+                &copy; 2026 Estefania Quintero. Todos los derechos reservados.
+            </p>
+            <div>
+                <!-- REDES SOCIALES-->
+                <a href="https://github.com/esquinterosuarez#" class="text-secondary me-3 fs-5" title="GitHub">
+                    <i class="bi bi-github"></i>
+                </a>
+                <a href="https://www.instagram.com/gato_atigrado1/#" class="text-secondary fs-5" title="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+            </div>
+        </div>
+</footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
